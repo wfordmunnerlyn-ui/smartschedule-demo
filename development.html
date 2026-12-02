@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="The AI component, improvements, and team behind Smart Schedule.">
+<title>Development and AI | Smart Schedule</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="site-head"><div class="shell bar"><a class="brand" href="index.html">FM Engineering</a><nav aria-label="Main navigation"><a href="index.html">Overview</a><a href="demo.html">Demo</a><a aria-current="page" href="development.html">Development</a></nav></div></header>
+<main class="shell section">
+  <p class="eyebrow">Smart Schedule</p><h1>Development and AI</h1>
+  <section class="section"><h2>How AI contributes</h2>
+    <p class="intro">The Windows app can request an optional recommendation from the Clemson RCD LLM Service. Smart Schedule first checks certifications, working hours, and schedule conflicts, then sends eligible candidate IDs and scheduling metrics to the model.</p>
+    <p>The model weighs factors such as travel and workload and returns a suggested technician with a reason. The app rechecks eligibility before applying the recommendation. Scheduler review remains available, and the rule-based workflow can run without the AI recommendation.</p>
+  </section>
+  <section class="section"><h2>What changed after the midterm</h2>
+    <dl class="changes">
+      <div><dt>Accounts and roles</dt><dd>Added username and password accounts that open the workspace selected at sign-up.</dd></div>
+      <div><dt>Preferred assignments</dt><dd>Added contractor preferences, pending verification, and approval through Notifications. A scheduler can approve when the technician has no linked account.</dd></div>
+      <div><dt>Clearer certification requirements</dt><dd>Feedback showed that disappearing names made it hard to understand eligibility. The form now shows the full roster and names the missing or expired requirement beside each unavailable choice.</dd></div>
+      <div><dt>Independent Windows setup</dt><dd>Moved the showcase build to a local server with Smart Schedule sign-in and automatic server startup from the Windows app.</dd></div>
+    </dl>
+  </section>
+  <section class="section"><h2>Team</h2><p><strong>FM Engineering</strong><br>Nate Flury<br>Ford Munnerlyn</p></section>
+  <section class="section"><h2>Next steps</h2><p>Verify production roster records, host the independent server for shared phone access, and add opt-in SMS or email alerts. Those delivery channels and App Store distribution are future work.</p></section>
+</main>
+<footer class="shell footer"><span>FM Engineering</span><span>Nate Flury · Ford Munnerlyn</span></footer>
+</body></html>
